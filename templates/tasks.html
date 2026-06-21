@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Tasks</title>
+</head>
+
+<body>
+
+<h2>All Tasks</h2>
+
+{% for task in tasks %}
+
+<hr>
+
+<h3>{{task[1]}}</h3>
+
+<p>{{task[2]}}</p>
+
+<p>Budget: {{task[3]}} BDT</p>
+
+<p>Location: {{task[4]}}</p>
+
+<p>Status: {{task[5]}}</p>
+
+{% endfor %}
+
+</body>
+</html>
